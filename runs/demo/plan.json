@@ -1,0 +1,420 @@
+{
+  "title": "बुद्धि का फल",
+  "logline": "बुद्धि का फल: बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+  "scenes": [
+    {
+      "id": "sc01",
+      "index": 1,
+      "title": "डरता हुआ जंगल",
+      "summary": "बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+      "mood": "dread",
+      "shot_ids": [
+        "s01",
+        "s02"
+      ]
+    },
+    {
+      "id": "sc02",
+      "index": 2,
+      "title": "बारी-बारी का सौदा",
+      "summary": "सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।",
+      "mood": "uneasy bargain",
+      "shot_ids": [
+        "s03",
+        "s04"
+      ]
+    },
+    {
+      "id": "sc03",
+      "index": 3,
+      "title": "खरगोश की चाल",
+      "summary": "एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।",
+      "mood": "playful tension",
+      "shot_ids": [
+        "s05",
+        "s06"
+      ]
+    },
+    {
+      "id": "sc04",
+      "index": 4,
+      "title": "कुएँ की परछाई",
+      "summary": "खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।",
+      "mood": "mystery",
+      "shot_ids": [
+        "s07",
+        "s08",
+        "s09",
+        "s10"
+      ]
+    },
+    {
+      "id": "sc05",
+      "index": 5,
+      "title": "बुद्धि की जीत",
+      "summary": "जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+      "mood": "triumph",
+      "shot_ids": [
+        "s11"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "scene_id": "sc01",
+      "index": 1,
+      "narration": "बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "simha"
+      ],
+      "location_id": "jungle",
+      "action": "बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+      "camera": "wide establishing shot, slow push-in",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था। CAMERA: wide establishing shot, slow push-in. MOOD: dread. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 7.62,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s02",
+      "scene_id": "sc01",
+      "index": 2,
+      "narration": "वह हर दिन एक जानवर का शिकार करता था। शेर के डर से जंगल में सन्नाटा छा गया।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "simha",
+        "vanvasi"
+      ],
+      "location_id": "jungle",
+      "action": "वह हर दिन एक जानवर का शिकार करता था। शेर के डर से जंगल में सन्नाटा छा गया।",
+      "camera": "medium tracking shot, eye level",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | जानवर = a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: वह हर दिन एक जानवर का शिकार करता था। शेर के डर से जंगल में सन्नाटा छा गया। CAMERA: medium tracking shot, eye level. MOOD: dread. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 10.72,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s03",
+      "scene_id": "sc02",
+      "index": 3,
+      "narration": "सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "simha",
+        "vanvasi"
+      ],
+      "location_id": "jungle",
+      "action": "सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।",
+      "camera": "wide two-shot, eye level",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | जानवर = a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे। CAMERA: wide two-shot, eye level. MOOD: uneasy bargain. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 8.47,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s04",
+      "scene_id": "sc02",
+      "index": 4,
+      "narration": "शेर मान गया। अब उसे शिकार के लिए भटकना नहीं पड़ता था, और जानवर रोज़ बारी-बारी से आने लगे।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "simha",
+        "vanvasi"
+      ],
+      "location_id": "jungle",
+      "action": "शेर मान गया। अब उसे शिकार के लिए भटकना नहीं पड़ता था, और जानवर रोज़ बारी-बारी से आने लगे।",
+      "camera": "medium close-up, warm light",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | जानवर = a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: शेर मान गया। अब उसे शिकार के लिए भटकना नहीं पड़ता था, और जानवर रोज़ बारी-बारी से आने लगे। CAMERA: medium close-up, warm light. MOOD: uneasy bargain. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 12.84,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s05",
+      "scene_id": "sc03",
+      "index": 5,
+      "narration": "एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "kharagosh"
+      ],
+      "location_id": "jungle",
+      "action": "एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।",
+      "camera": "medium shot, confident walk, slight low angle",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था। CAMERA: medium shot, confident walk, slight low angle. MOOD: playful tension. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 7.76,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s06",
+      "scene_id": "sc03",
+      "index": 6,
+      "narration": "खरगोश देर से पहुँचा। भूखे शेर ने गुस्से से दहाड़ लगाई।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "simha",
+        "kharagosh"
+      ],
+      "location_id": "jungle",
+      "action": "खरगोश देर से पहुँचा। भूखे शेर ने गुस्से से दहाड़ लगाई।",
+      "camera": "low-angle close-up, dramatic",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: खरगोश देर से पहुँचा। भूखे शेर ने गुस्से से दहाड़ लगाई। CAMERA: low-angle close-up, dramatic. MOOD: playful tension. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 7.91,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s07",
+      "scene_id": "sc04",
+      "index": 7,
+      "narration": "खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "simha",
+        "kharagosh"
+      ],
+      "location_id": "well",
+      "action": "खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।",
+      "camera": "close-up two-shot, over-the-shoulder framing",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: कुआँ — an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below. ACTION: खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था। CAMERA: close-up two-shot, over-the-shoulder framing. MOOD: mystery. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 8.61,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s08",
+      "scene_id": "sc04",
+      "index": 8,
+      "narration": "वह कहता था, यह जंगल मेरा है। मैं भागकर आया हूँ।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "simha",
+        "kharagosh"
+      ],
+      "location_id": "well",
+      "action": "वह कहता था, यह जंगल मेरा है। मैं भागकर आया हूँ।",
+      "camera": "medium close-up, tense",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: कुआँ — an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below. ACTION: वह कहता था, यह जंगल मेरा है। मैं भागकर आया हूँ। CAMERA: medium close-up, tense. MOOD: mystery. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 6.92,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s09",
+      "scene_id": "sc04",
+      "index": 9,
+      "narration": "शेर क्रोधित हुआ। खरगोश उसे गहरे कुएँ पर ले गया।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "simha",
+        "kharagosh"
+      ],
+      "location_id": "well",
+      "action": "शेर क्रोधित हुआ। खरगोश उसे गहरे कुएँ पर ले गया।",
+      "camera": "wide shot following the characters",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: कुआँ — an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below. ACTION: शेर क्रोधित हुआ। खरगोश उसे गहरे कुएँ पर ले गया। CAMERA: wide shot following the characters. MOOD: mystery. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 6.92,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s10",
+      "scene_id": "sc04",
+      "index": 10,
+      "narration": "शेर ने परछाई देखी और उसे दूसरा शेर समझा। वह दहाड़ता हुआ कुएँ में कूद गया।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "simha"
+      ],
+      "location_id": "well",
+      "action": "शेर ने परछाई देखी और उसे दूसरा शेर समझा। वह दहाड़ता हुआ कुएँ में कूद गया।",
+      "camera": "high-angle medium shot over the well",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist. SETTING: कुआँ — an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below. ACTION: शेर ने परछाई देखी और उसे दूसरा शेर समझा। वह दहाड़ता हुआ कुएँ में कूद गया। CAMERA: high-angle medium shot over the well. MOOD: mystery. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 10.58,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "s11",
+      "scene_id": "sc05",
+      "index": 11,
+      "narration": "जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+      "speaker": "Narrator",
+      "character_ids": [
+        "kharagosh",
+        "vanvasi"
+      ],
+      "location_id": "jungle",
+      "action": "जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+      "camera": "wide celebratory shot, golden light",
+      "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist | जानवर = a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि। CAMERA: wide celebratory shot, golden light. MOOD: triumph. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+      "estimated_duration_s": 10.44,
+      "status": "pending",
+      "attempts": 0,
+      "provider": "",
+      "clip_path": "",
+      "clip_duration_s": 0.0,
+      "keyframe_path": "",
+      "seed": 0,
+      "qc_passed": false,
+      "qc_score": 0.0,
+      "qc_issues": [],
+      "generation_time_s": 0.0,
+      "cost_usd": 0.0
+    }
+  ],
+  "characters": [
+    {
+      "id": "simha",
+      "name": "शेर",
+      "role": "antagonist",
+      "visual_description": "a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist",
+      "voice_id": "",
+      "aliases": []
+    },
+    {
+      "id": "kharagosh",
+      "name": "खरगोश",
+      "role": "protagonist",
+      "visual_description": "a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist",
+      "voice_id": "",
+      "aliases": []
+    },
+    {
+      "id": "vanvasi",
+      "name": "जानवर",
+      "role": "ensemble",
+      "visual_description": "a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits",
+      "voice_id": "",
+      "aliases": [
+        "जंगल के जानवर",
+        "वनवासी"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": "jungle",
+      "name": "जंगल",
+      "keywords": [
+        "वन",
+        "पेड़",
+        "झाड़ी"
+      ],
+      "visual_description": "an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight"
+    },
+    {
+      "id": "well",
+      "name": "कुआँ",
+      "keywords": [
+        "कुएँ",
+        "कुएं",
+        "कूप"
+      ],
+      "visual_description": "an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below"
+    }
+  ]
+}

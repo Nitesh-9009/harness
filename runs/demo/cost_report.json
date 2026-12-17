@@ -1,0 +1,681 @@
+{
+  "generated_at": "2026-12-17T20:00:41",
+  "pricing_date": "2026-12-17",
+  "measured": {
+    "run_id": "20261217-195346-7e796b",
+    "stage": "complete",
+    "final_video": "final.mp4",
+    "duration_s": 85.666,
+    "duration_min": 1.4278,
+    "shots": 11,
+    "scenes": 5,
+    "retries": 0,
+    "narration_characters": 678,
+    "voice_seconds": 73.728,
+    "total_api_cost_usd": 0.0,
+    "cost_per_finished_minute_usd": 0.0,
+    "total_runtime_s": 254.909,
+    "runtime_per_finished_minute_s": 178.537,
+    "cost_by_stage_usd": {
+      "planning": 0.0,
+      "keyframes": 0.0,
+      "video": 0.0,
+      "voice": 0.0
+    },
+    "time_by_stage_s": {
+      "planning": 0.004,
+      "story_bible": 0.0,
+      "shot_generation": 117.846,
+      "voice": 16.6,
+      "assembly": 120.445,
+      "reporting": 0.014
+    },
+    "voice_provider": "edge-tts"
+  },
+  "cost_ledger": [
+    {
+      "stage": "planning",
+      "provider": "local-heuristic",
+      "units": 1.0,
+      "unit": "episode",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "model=rules-v1; tokens in/out=0/0; $0.00 per episode",
+      "billable": false,
+      "pricing_source": "Built in; no API cost"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s01 attempt 1: supplied art: s01.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 10.13,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s01 attempt 1: local Ken Burns (zoom_in); rendered 10.1s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s02 attempt 1: supplied art: s02.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 13.23,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s02 attempt 1: local Ken Burns (zoom_out); rendered 13.2s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s03 attempt 1: supplied art: s03.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 10.97,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s03 attempt 1: local Ken Burns (zoom_in); rendered 11.0s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s04 attempt 1: supplied art: s04.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 15.33,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s04 attempt 1: local Ken Burns (zoom_out); rendered 15.3s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s05 attempt 1: supplied art: s05.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 10.27,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s05 attempt 1: local Ken Burns (zoom_in); rendered 10.3s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s06 attempt 1: supplied art: s06.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 10.4,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s06 attempt 1: local Ken Burns (zoom_out); rendered 10.4s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s07 attempt 1: supplied art: s07.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 11.1,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s07 attempt 1: local Ken Burns (zoom_in); rendered 11.1s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s08 attempt 1: supplied art: s08.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 9.43,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s08 attempt 1: local Ken Burns (zoom_out); rendered 9.4s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s09 attempt 1: supplied art: s09.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 9.43,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s09 attempt 1: local Ken Burns (zoom_in); rendered 9.4s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s10 attempt 1: supplied art: s10.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 13.07,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s10 attempt 1: local Ken Burns (zoom_out); rendered 13.1s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s11 attempt 1: supplied art: s11.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 12.93,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s11 attempt 1: local Ken Burns (zoom_in); rendered 12.9s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 52.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s01: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 74.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s02: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 58.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s03: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 89.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s04: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 53.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s05: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 54.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s06: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 59.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s07: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 47.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s08: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 47.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s09: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 73.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s10: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 72.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s11: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    }
+  ],
+  "time_log": [
+    {
+      "stage": "planning",
+      "seconds": 0.004,
+      "note": "local-heuristic:rules-v1"
+    },
+    {
+      "stage": "story_bible",
+      "seconds": 0.0,
+      "note": "bible + prompt compilation"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 10.472,
+      "note": "s01 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 16.664,
+      "note": "s02 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 12.105,
+      "note": "s03 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 15.005,
+      "note": "s04 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 9.107,
+      "note": "s05 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 7.289,
+      "note": "s06 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 11.109,
+      "note": "s07 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 8.181,
+      "note": "s08 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 8.036,
+      "note": "s09 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 9.991,
+      "note": "s10 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 9.887,
+      "note": "s11 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "voice",
+      "seconds": 3.305,
+      "note": "s01 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.295,
+      "note": "s02 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.385,
+      "note": "s03 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.335,
+      "note": "s04 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.239,
+      "note": "s05 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.483,
+      "note": "s06 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.303,
+      "note": "s07 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.258,
+      "note": "s08 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.354,
+      "note": "s09 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.353,
+      "note": "s10 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.29,
+      "note": "s11 edge-tts"
+    },
+    {
+      "stage": "assembly",
+      "seconds": 120.445,
+      "note": "cards + conform + ASS burn-in + audio mix + mux"
+    },
+    {
+      "stage": "reporting",
+      "seconds": 0.014,
+      "note": "review pack + reports"
+    }
+  ],
+  "production_scenarios": [
+    {
+      "name": "Demo / offline",
+      "description": "Supplied art, local FFmpeg motion, local planner, Edge demo voice; no API fees.",
+      "shots": 11,
+      "shot_seconds": 8.0,
+      "duration_s": 85.666,
+      "retry_rate": 0.0,
+      "chars": 678,
+      "lines": {
+        "planning": 0.0,
+        "keyframes": 0.0,
+        "video": 0.0,
+        "voice": 0.0,
+        "assembly_compute": 0.0
+      },
+      "api_usd": 0.0,
+      "review_usd": 0.0,
+      "total_usd": 0.0,
+      "per_minute_usd": 0.0,
+      "api_per_minute_usd": 0.0,
+      "assumptions": [
+        "List prices checked 2026-12-17; FX assumption INR 90 = USD 1.",
+        "11 shots x 8.0s, 86s finished episode, 678 spoken characters.",
+        "Regeneration buffer 0% on keyframes and video.",
+        "No human review cost included."
+      ]
+    },
+    {
+      "name": "Lean production",
+      "description": "Gemini planner + Nano Banana keyframes + Veo 3.1 Fast (audio generated and discarded) + Sarvam V4 Flash + 12 min review.",
+      "shots": 11,
+      "shot_seconds": 8.0,
+      "duration_s": 85.666,
+      "retry_rate": 0.2,
+      "chars": 678,
+      "lines": {
+        "planning": 0.012375,
+        "keyframes": 0.48383999999999994,
+        "video": 10.56,
+        "voice": 0.015066666666666667,
+        "assembly_compute": 0.0
+      },
+      "api_usd": 11.071281666666668,
+      "review_usd": 3.0,
+      "total_usd": 14.071281666666668,
+      "per_minute_usd": 9.855449069642566,
+      "api_per_minute_usd": 7.754265402843603,
+      "assumptions": [
+        "List prices checked 2026-12-17; FX assumption INR 90 = USD 1.",
+        "11 shots x 8.0s, 86s finished episode, 678 spoken characters.",
+        "Regeneration buffer 20% on keyframes and video.",
+        "Review 12 min at USD 15/hour."
+      ]
+    },
+    {
+      "name": "Lean, no review cost",
+      "description": "Same as Lean production but without a human-review line item.",
+      "shots": 11,
+      "shot_seconds": 8.0,
+      "duration_s": 85.666,
+      "retry_rate": 0.2,
+      "chars": 678,
+      "lines": {
+        "planning": 0.012375,
+        "keyframes": 0.48383999999999994,
+        "video": 10.56,
+        "voice": 0.015066666666666667,
+        "assembly_compute": 0.0
+      },
+      "api_usd": 11.071281666666668,
+      "review_usd": 0.0,
+      "total_usd": 11.071281666666668,
+      "per_minute_usd": 7.754265402843603,
+      "api_per_minute_usd": 7.754265402843603,
+      "assumptions": [
+        "List prices checked 2026-12-17; FX assumption INR 90 = USD 1.",
+        "11 shots x 8.0s, 86s finished episode, 678 spoken characters.",
+        "Regeneration buffer 20% on keyframes and video.",
+        "No human review cost included."
+      ]
+    },
+    {
+      "name": "Lean at video-only rate",
+      "description": "Same as Lean production if your Veo project can disable generated audio ($0.08/s).",
+      "shots": 11,
+      "shot_seconds": 8.0,
+      "duration_s": 85.666,
+      "retry_rate": 0.2,
+      "chars": 678,
+      "lines": {
+        "planning": 0.012375,
+        "keyframes": 0.48383999999999994,
+        "video": 8.448,
+        "voice": 0.015066666666666667,
+        "assembly_compute": 0.0
+      },
+      "api_usd": 8.959281666666667,
+      "review_usd": 3.0,
+      "total_usd": 11.959281666666667,
+      "per_minute_usd": 8.376215768216095,
+      "api_per_minute_usd": 6.275032101417132,
+      "assumptions": [
+        "List prices checked 2026-12-17; FX assumption INR 90 = USD 1.",
+        "11 shots x 8.0s, 86s finished episode, 678 spoken characters.",
+        "Regeneration buffer 20% on keyframes and video.",
+        "Review 12 min at USD 15/hour."
+      ]
+    },
+    {
+      "name": "Premium",
+      "description": "Gemini planner + Nano Banana keyframes + Veo 3.1 standard at the audio-included $0.40/s list rate + 12 min review.",
+      "shots": 11,
+      "shot_seconds": 8.0,
+      "duration_s": 85.666,
+      "retry_rate": 0.2,
+      "chars": 678,
+      "lines": {
+        "planning": 0.012375,
+        "keyframes": 0.48383999999999994,
+        "video": 42.24,
+        "voice": 0.015066666666666667,
+        "assembly_compute": 0.0
+      },
+      "api_usd": 42.75128166666667,
+      "review_usd": 3.0,
+      "total_usd": 45.75128166666667,
+      "per_minute_usd": 32.04394859103962,
+      "api_per_minute_usd": 29.94276492424066,
+      "assumptions": [
+        "List prices checked 2026-12-17; FX assumption INR 90 = USD 1.",
+        "11 shots x 8.0s, 86s finished episode, 678 spoken characters.",
+        "Regeneration buffer 20% on keyframes and video.",
+        "Review 12 min at USD 15/hour."
+      ]
+    }
+  ],
+  "review_flags": []
+}

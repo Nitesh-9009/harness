@@ -1,0 +1,130 @@
+{
+  "title": "बुद्धि का फल",
+  "logline": "बुद्धि का फल: बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+  "language": "hi",
+  "language_name": "हिंदी",
+  "source_title": "Panchatantra: The Lion and the Hare",
+  "source_license": "Public domain (Panchatantra, Sanskrit; translation by Arthur W. Ryder, 1925)",
+  "style": {
+    "art_style": "Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition.",
+    "palette": "emerald green, deep indigo, saffron, antique gold, warm parchment cream",
+    "negative_prompt": "text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels",
+    "visual_notes": "Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations.",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "narrator_voice": "hi-IN-MadhurNeural",
+    "voice_rate": "+0%",
+    "music_mood": "gentle tanpura drone, hand percussion, no vocals",
+    "intro_kicker": "कथा रील प्रस्तुत करता है",
+    "source_label": "पंचतंत्र की कथा • हिंदी",
+    "end_kicker": "कथा का सार",
+    "end_line_1": "छोटा शरीर, बड़ी बुद्धि।",
+    "end_line_2": "जो बुद्धि से काम लेता है,\nवही जीतता है।",
+    "end_note": "पंचतंत्र • सार्वजनिक संपदा"
+  },
+  "characters": [
+    {
+      "id": "simha",
+      "name": "शेर",
+      "role": "antagonist",
+      "visual_description": "a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist",
+      "voice_id": "",
+      "aliases": []
+    },
+    {
+      "id": "kharagosh",
+      "name": "खरगोश",
+      "role": "protagonist",
+      "visual_description": "a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist",
+      "voice_id": "",
+      "aliases": []
+    },
+    {
+      "id": "vanvasi",
+      "name": "जानवर",
+      "role": "ensemble",
+      "visual_description": "a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits",
+      "voice_id": "",
+      "aliases": [
+        "जंगल के जानवर",
+        "वनवासी"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": "jungle",
+      "name": "जंगल",
+      "keywords": [
+        "वन",
+        "पेड़",
+        "झाड़ी"
+      ],
+      "visual_description": "an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight"
+    },
+    {
+      "id": "well",
+      "name": "कुआँ",
+      "keywords": [
+        "कुएँ",
+        "कुएं",
+        "कूप"
+      ],
+      "visual_description": "an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "sc01",
+      "index": 1,
+      "title": "डरता हुआ जंगल",
+      "summary": "बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+      "mood": "dread",
+      "shot_count": 2
+    },
+    {
+      "id": "sc02",
+      "index": 2,
+      "title": "बारी-बारी का सौदा",
+      "summary": "सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।",
+      "mood": "uneasy bargain",
+      "shot_count": 2
+    },
+    {
+      "id": "sc03",
+      "index": 3,
+      "title": "खरगोश की चाल",
+      "summary": "एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।",
+      "mood": "playful tension",
+      "shot_count": 2
+    },
+    {
+      "id": "sc04",
+      "index": 4,
+      "title": "कुएँ की परछाई",
+      "summary": "खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।",
+      "mood": "mystery",
+      "shot_count": 4
+    },
+    {
+      "id": "sc05",
+      "index": 5,
+      "title": "बुद्धि की जीत",
+      "summary": "जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+      "mood": "triumph",
+      "shot_count": 1
+    }
+  ],
+  "rules": [
+    "Format: vertical 9:16, 1080x1920, 30 fps, 60-90 seconds.",
+    "Language: all narration and subtitles are in हिंदी; no translation in the voice track.",
+    "Visuals: reuse the exact character and location descriptions from this bible in every prompt.",
+    "Continuity: keep wardrobe, age, body shape, colours, scars, props and hair identical across shots.",
+    "Fidelity: show only events in the shot narration; do not add new characters, places, numbers or claims.",
+    "Source: Panchatantra: The Lion and the Hare (Public domain (Panchatantra, Sanskrit; translation by Arthur W. Ryder, 1925)).",
+    "Text: no baked-in text, captions, logos or watermarks inside generated pictures; subtitles and cards are added in assembly.",
+    "Do not use a character sheet, collage or split panel as a finished shot.",
+    "Music direction (not generated in the offline demo): gentle tanpura drone, hand percussion, no vocals."
+  ]
+}

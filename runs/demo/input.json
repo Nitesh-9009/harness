@@ -1,0 +1,76 @@
+{
+  "title": "बुद्धि का फल",
+  "language": "hi",
+  "script": "[SCENE: डरता हुआ जंगल]\nबहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।\nवह हर दिन एक जानवर का शिकार करता था। शेर के डर से जंगल में सन्नाटा छा गया।\n[SCENE: बारी-बारी का सौदा]\nसब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।\nशेर मान गया। अब उसे शिकार के लिए भटकना नहीं पड़ता था, और जानवर रोज़ बारी-बारी से आने लगे।\n[SCENE: खरगोश की चाल]\nएक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।\nखरगोश देर से पहुँचा। भूखे शेर ने गुस्से से दहाड़ लगाई।\n[SCENE: कुएँ की परछाई]\nखरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।\nवह कहता था, यह जंगल मेरा है। मैं भागकर आया हूँ।\nशेर क्रोधित हुआ। खरगोश उसे गहरे कुएँ पर ले गया।\nशेर ने परछाई देखी और उसे दूसरा शेर समझा। वह दहाड़ता हुआ कुएँ में कूद गया।\n[SCENE: बुद्धि की जीत]\nजंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+  "language_name": "हिंदी",
+  "source_title": "Panchatantra: The Lion and the Hare",
+  "source_text": "A lion in a forest killed the animals every day. The animals agreed to send one animal each day as his meal. One day it was the turn of a small hare. The hare arrived late and told the lion that another lion had stopped him on the way and claimed the forest. The lion demanded to be shown the rival. The hare led him to a well. The lion saw his own reflection in the water, thought it was the other lion, leapt into the well and drowned. The animals praised the hare's cleverness.",
+  "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Ryder)/Book_I/The_Lion_and_the_Hare",
+  "license": "Public domain (Panchatantra, Sanskrit; translation by Arthur W. Ryder, 1925)",
+  "tone": "warm dramatic folk tale, tense, then triumphant",
+  "target_duration_s": 85,
+  "style": {
+    "art_style": "Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition.",
+    "palette": "emerald green, deep indigo, saffron, antique gold, warm parchment cream",
+    "visual_notes": "Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations.",
+    "negative_prompt": "text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels",
+    "narrator_voice": "hi-IN-MadhurNeural",
+    "voice_rate": "+0%",
+    "music_mood": "gentle tanpura drone, hand percussion, no vocals",
+    "intro_kicker": "कथा रील प्रस्तुत करता है",
+    "source_label": "पंचतंत्र की कथा • हिंदी",
+    "end_kicker": "कथा का सार",
+    "end_line_1": "छोटा शरीर, बड़ी बुद्धि।",
+    "end_line_2": "जो बुद्धि से काम लेता है,\nवही जीतता है।",
+    "end_note": "पंचतंत्र • सार्वजनिक संपदा"
+  },
+  "cast": [
+    {
+      "id": "simha",
+      "name": "शेर",
+      "role": "antagonist",
+      "visual_description": "a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist",
+      "aliases": []
+    },
+    {
+      "id": "kharagosh",
+      "name": "खरगोश",
+      "role": "protagonist",
+      "visual_description": "a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist",
+      "aliases": []
+    },
+    {
+      "id": "vanvasi",
+      "name": "जानवर",
+      "role": "ensemble",
+      "visual_description": "a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits",
+      "aliases": [
+        "जंगल के जानवर",
+        "वनवासी"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": "jungle",
+      "name": "जंगल",
+      "keywords": [
+        "जंगल",
+        "वन",
+        "पेड़",
+        "झाड़ी"
+      ],
+      "visual_description": "an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight"
+    },
+    {
+      "id": "well",
+      "name": "कुआँ",
+      "keywords": [
+        "कुएँ",
+        "कुएं",
+        "कूप"
+      ],
+      "visual_description": "an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below"
+    }
+  ]
+}

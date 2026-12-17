@@ -1,0 +1,6 @@
+Pillow>=10.0
+edge-tts>=7.0
+requests>=2.31
+pytest>=8.0
+# Optional: real Veo 3.1 video generation through Google Gen AI SDK
+# google-genai>=1.0

@@ -1,0 +1,123 @@
+[
+  {
+    "shot_id": "s01",
+    "path": "voice/s01.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 5.448,
+    "characters": 52,
+    "cost_usd": 0.0,
+    "generation_time_s": 3.305,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s02",
+    "path": "voice/s02.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 7.704,
+    "characters": 74,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.295,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s03",
+    "path": "voice/s03.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 5.832,
+    "characters": 58,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.385,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s04",
+    "path": "voice/s04.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 8.976,
+    "characters": 89,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.335,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s05",
+    "path": "voice/s05.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 6.456,
+    "characters": 53,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.239,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s06",
+    "path": "voice/s06.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 6.216,
+    "characters": 54,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.483,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s07",
+    "path": "voice/s07.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 5.664,
+    "characters": 59,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.303,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s08",
+    "path": "voice/s08.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 6.552,
+    "characters": 47,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.258,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s09",
+    "path": "voice/s09.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 5.616,
+    "characters": 47,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.354,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s10",
+    "path": "voice/s10.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 7.848,
+    "characters": 73,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.353,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  },
+  {
+    "shot_id": "s11",
+    "path": "voice/s11.mp3",
+    "provider": "edge-tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "duration_s": 7.416,
+    "characters": 72,
+    "cost_usd": 0.0,
+    "generation_time_s": 1.29,
+    "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+  }
+]

@@ -1,0 +1,2037 @@
+{
+  "run_id": "20261217-195346-7e796b",
+  "created_at": "2026-12-17T19:53:46",
+  "updated_at": "2026-12-17T19:58:04",
+  "stage": "complete",
+  "completed_stages": [
+    "planned",
+    "bible_built",
+    "qc_complete",
+    "voiced",
+    "assembled",
+    "complete"
+  ],
+  "input": {
+    "title": "बुद्धि का फल",
+    "language": "hi",
+    "script": "[SCENE: डरता हुआ जंगल]\nबहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।\nवह हर दिन एक जानवर का शिकार करता था। शेर के डर से जंगल में सन्नाटा छा गया।\n[SCENE: बारी-बारी का सौदा]\nसब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।\nशेर मान गया। अब उसे शिकार के लिए भटकना नहीं पड़ता था, और जानवर रोज़ बारी-बारी से आने लगे।\n[SCENE: खरगोश की चाल]\nएक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।\nखरगोश देर से पहुँचा। भूखे शेर ने गुस्से से दहाड़ लगाई।\n[SCENE: कुएँ की परछाई]\nखरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।\nवह कहता था, यह जंगल मेरा है। मैं भागकर आया हूँ।\nशेर क्रोधित हुआ। खरगोश उसे गहरे कुएँ पर ले गया।\nशेर ने परछाई देखी और उसे दूसरा शेर समझा। वह दहाड़ता हुआ कुएँ में कूद गया।\n[SCENE: बुद्धि की जीत]\nजंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+    "language_name": "हिंदी",
+    "source_title": "Panchatantra: The Lion and the Hare",
+    "source_text": "A lion in a forest killed the animals every day. The animals agreed to send one animal each day as his meal. One day it was the turn of a small hare. The hare arrived late and told the lion that another lion had stopped him on the way and claimed the forest. The lion demanded to be shown the rival. The hare led him to a well. The lion saw his own reflection in the water, thought it was the other lion, leapt into the well and drowned. The animals praised the hare's cleverness.",
+    "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Ryder)/Book_I/The_Lion_and_the_Hare",
+    "license": "Public domain (Panchatantra, Sanskrit; translation by Arthur W. Ryder, 1925)",
+    "tone": "warm dramatic folk tale, tense, then triumphant",
+    "target_duration_s": 85,
+    "style": {
+      "art_style": "Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition.",
+      "palette": "emerald green, deep indigo, saffron, antique gold, warm parchment cream",
+      "visual_notes": "Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations.",
+      "negative_prompt": "text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels",
+      "narrator_voice": "hi-IN-MadhurNeural",
+      "voice_rate": "+0%",
+      "music_mood": "gentle tanpura drone, hand percussion, no vocals",
+      "intro_kicker": "कथा रील प्रस्तुत करता है",
+      "source_label": "पंचतंत्र की कथा • हिंदी",
+      "end_kicker": "कथा का सार",
+      "end_line_1": "छोटा शरीर, बड़ी बुद्धि।",
+      "end_line_2": "जो बुद्धि से काम लेता है,\nवही जीतता है।",
+      "end_note": "पंचतंत्र • सार्वजनिक संपदा"
+    },
+    "cast": [
+      {
+        "id": "simha",
+        "name": "शेर",
+        "role": "antagonist",
+        "visual_description": "a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist",
+        "aliases": []
+      },
+      {
+        "id": "kharagosh",
+        "name": "खरगोश",
+        "role": "protagonist",
+        "visual_description": "a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist",
+        "aliases": []
+      },
+      {
+        "id": "vanvasi",
+        "name": "जानवर",
+        "role": "ensemble",
+        "visual_description": "a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits",
+        "aliases": [
+          "जंगल के जानवर",
+          "वनवासी"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "id": "jungle",
+        "name": "जंगल",
+        "keywords": [
+          "जंगल",
+          "वन",
+          "पेड़",
+          "झाड़ी"
+        ],
+        "visual_description": "an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight"
+      },
+      {
+        "id": "well",
+        "name": "कुआँ",
+        "keywords": [
+          "कुएँ",
+          "कुएं",
+          "कूप"
+        ],
+        "visual_description": "an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below"
+      }
+    ]
+  },
+  "config": {
+    "out_dir": "runs\\demo",
+    "input_path": "examples/lion_and_hare.hi.json",
+    "planner": "local",
+    "video": "local",
+    "tts": "edge",
+    "art_provider": "local",
+    "art_dir": "examples/lion_and_hare/art",
+    "planner_model": "",
+    "video_model": "",
+    "image_model": "",
+    "tts_model": "",
+    "tts_voice": "",
+    "max_attempts": 2,
+    "seed": 42,
+    "review_gate": false,
+    "allow_draft": false,
+    "resume": false,
+    "force": true,
+    "keep_temp": false,
+    "extra": {}
+  },
+  "plan": {
+    "title": "बुद्धि का फल",
+    "logline": "बुद्धि का फल: बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+    "scenes": [
+      {
+        "id": "sc01",
+        "index": 1,
+        "title": "डरता हुआ जंगल",
+        "summary": "बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+        "mood": "dread",
+        "shot_ids": [
+          "s01",
+          "s02"
+        ]
+      },
+      {
+        "id": "sc02",
+        "index": 2,
+        "title": "बारी-बारी का सौदा",
+        "summary": "सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।",
+        "mood": "uneasy bargain",
+        "shot_ids": [
+          "s03",
+          "s04"
+        ]
+      },
+      {
+        "id": "sc03",
+        "index": 3,
+        "title": "खरगोश की चाल",
+        "summary": "एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।",
+        "mood": "playful tension",
+        "shot_ids": [
+          "s05",
+          "s06"
+        ]
+      },
+      {
+        "id": "sc04",
+        "index": 4,
+        "title": "कुएँ की परछाई",
+        "summary": "खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।",
+        "mood": "mystery",
+        "shot_ids": [
+          "s07",
+          "s08",
+          "s09",
+          "s10"
+        ]
+      },
+      {
+        "id": "sc05",
+        "index": 5,
+        "title": "बुद्धि की जीत",
+        "summary": "जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+        "mood": "triumph",
+        "shot_ids": [
+          "s11"
+        ]
+      }
+    ],
+    "shots": [
+      {
+        "id": "s01",
+        "scene_id": "sc01",
+        "index": 1,
+        "narration": "बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "simha"
+        ],
+        "location_id": "jungle",
+        "action": "बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+        "camera": "wide establishing shot, slow push-in",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था। CAMERA: wide establishing shot, slow push-in. MOOD: dread. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 7.62,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s01.mp4",
+        "clip_duration_s": 10.133,
+        "keyframe_path": "keyframes/s01.png",
+        "seed": 143,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 10.472,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s02",
+        "scene_id": "sc01",
+        "index": 2,
+        "narration": "वह हर दिन एक जानवर का शिकार करता था। शेर के डर से जंगल में सन्नाटा छा गया।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "simha",
+          "vanvasi"
+        ],
+        "location_id": "jungle",
+        "action": "वह हर दिन एक जानवर का शिकार करता था। शेर के डर से जंगल में सन्नाटा छा गया।",
+        "camera": "medium tracking shot, eye level",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | जानवर = a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: वह हर दिन एक जानवर का शिकार करता था। शेर के डर से जंगल में सन्नाटा छा गया। CAMERA: medium tracking shot, eye level. MOOD: dread. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 10.72,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s02.mp4",
+        "clip_duration_s": 13.233,
+        "keyframe_path": "keyframes/s02.png",
+        "seed": 243,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 16.664,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s03",
+        "scene_id": "sc02",
+        "index": 3,
+        "narration": "सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "simha",
+          "vanvasi"
+        ],
+        "location_id": "jungle",
+        "action": "सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।",
+        "camera": "wide two-shot, eye level",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | जानवर = a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे। CAMERA: wide two-shot, eye level. MOOD: uneasy bargain. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 8.47,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s03.mp4",
+        "clip_duration_s": 10.967,
+        "keyframe_path": "keyframes/s03.png",
+        "seed": 343,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 12.105,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s04",
+        "scene_id": "sc02",
+        "index": 4,
+        "narration": "शेर मान गया। अब उसे शिकार के लिए भटकना नहीं पड़ता था, और जानवर रोज़ बारी-बारी से आने लगे।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "simha",
+          "vanvasi"
+        ],
+        "location_id": "jungle",
+        "action": "शेर मान गया। अब उसे शिकार के लिए भटकना नहीं पड़ता था, और जानवर रोज़ बारी-बारी से आने लगे।",
+        "camera": "medium close-up, warm light",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | जानवर = a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: शेर मान गया। अब उसे शिकार के लिए भटकना नहीं पड़ता था, और जानवर रोज़ बारी-बारी से आने लगे। CAMERA: medium close-up, warm light. MOOD: uneasy bargain. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 12.84,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s04.mp4",
+        "clip_duration_s": 15.333,
+        "keyframe_path": "keyframes/s04.png",
+        "seed": 443,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 15.005,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s05",
+        "scene_id": "sc03",
+        "index": 5,
+        "narration": "एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "kharagosh"
+        ],
+        "location_id": "jungle",
+        "action": "एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।",
+        "camera": "medium shot, confident walk, slight low angle",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था। CAMERA: medium shot, confident walk, slight low angle. MOOD: playful tension. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 7.76,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s05.mp4",
+        "clip_duration_s": 10.267,
+        "keyframe_path": "keyframes/s05.png",
+        "seed": 543,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 9.107,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s06",
+        "scene_id": "sc03",
+        "index": 6,
+        "narration": "खरगोश देर से पहुँचा। भूखे शेर ने गुस्से से दहाड़ लगाई।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "simha",
+          "kharagosh"
+        ],
+        "location_id": "jungle",
+        "action": "खरगोश देर से पहुँचा। भूखे शेर ने गुस्से से दहाड़ लगाई।",
+        "camera": "low-angle close-up, dramatic",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: खरगोश देर से पहुँचा। भूखे शेर ने गुस्से से दहाड़ लगाई। CAMERA: low-angle close-up, dramatic. MOOD: playful tension. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 7.91,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s06.mp4",
+        "clip_duration_s": 10.4,
+        "keyframe_path": "keyframes/s06.png",
+        "seed": 643,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 7.289,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s07",
+        "scene_id": "sc04",
+        "index": 7,
+        "narration": "खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "simha",
+          "kharagosh"
+        ],
+        "location_id": "well",
+        "action": "खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।",
+        "camera": "close-up two-shot, over-the-shoulder framing",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: कुआँ — an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below. ACTION: खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था। CAMERA: close-up two-shot, over-the-shoulder framing. MOOD: mystery. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 8.61,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s07.mp4",
+        "clip_duration_s": 11.1,
+        "keyframe_path": "keyframes/s07.png",
+        "seed": 743,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 11.109,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s08",
+        "scene_id": "sc04",
+        "index": 8,
+        "narration": "वह कहता था, यह जंगल मेरा है। मैं भागकर आया हूँ।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "simha",
+          "kharagosh"
+        ],
+        "location_id": "well",
+        "action": "वह कहता था, यह जंगल मेरा है। मैं भागकर आया हूँ।",
+        "camera": "medium close-up, tense",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: कुआँ — an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below. ACTION: वह कहता था, यह जंगल मेरा है। मैं भागकर आया हूँ। CAMERA: medium close-up, tense. MOOD: mystery. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 6.92,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s08.mp4",
+        "clip_duration_s": 9.433,
+        "keyframe_path": "keyframes/s08.png",
+        "seed": 843,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 8.181,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s09",
+        "scene_id": "sc04",
+        "index": 9,
+        "narration": "शेर क्रोधित हुआ। खरगोश उसे गहरे कुएँ पर ले गया।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "simha",
+          "kharagosh"
+        ],
+        "location_id": "well",
+        "action": "शेर क्रोधित हुआ। खरगोश उसे गहरे कुएँ पर ले गया।",
+        "camera": "wide shot following the characters",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist | खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist. SETTING: कुआँ — an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below. ACTION: शेर क्रोधित हुआ। खरगोश उसे गहरे कुएँ पर ले गया। CAMERA: wide shot following the characters. MOOD: mystery. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 6.92,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s09.mp4",
+        "clip_duration_s": 9.433,
+        "keyframe_path": "keyframes/s09.png",
+        "seed": 943,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 8.036,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s10",
+        "scene_id": "sc04",
+        "index": 10,
+        "narration": "शेर ने परछाई देखी और उसे दूसरा शेर समझा। वह दहाड़ता हुआ कुएँ में कूद गया।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "simha"
+        ],
+        "location_id": "well",
+        "action": "शेर ने परछाई देखी और उसे दूसरा शेर समझा। वह दहाड़ता हुआ कुएँ में कूद गया।",
+        "camera": "high-angle medium shot over the well",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): शेर = a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist. SETTING: कुआँ — an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below. ACTION: शेर ने परछाई देखी और उसे दूसरा शेर समझा। वह दहाड़ता हुआ कुएँ में कूद गया। CAMERA: high-angle medium shot over the well. MOOD: mystery. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 10.58,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s10.mp4",
+        "clip_duration_s": 13.067,
+        "keyframe_path": "keyframes/s10.png",
+        "seed": 1043,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 9.991,
+        "cost_usd": 0.0
+      },
+      {
+        "id": "s11",
+        "scene_id": "sc05",
+        "index": 11,
+        "narration": "जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+        "speaker": "Narrator",
+        "character_ids": [
+          "kharagosh",
+          "vanvasi"
+        ],
+        "location_id": "jungle",
+        "action": "जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+        "camera": "wide celebratory shot, golden light",
+        "visual_prompt": "STYLE: Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition. Palette: emerald green, deep indigo, saffron, antique gold, warm parchment cream. VISUAL NOTES: Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations. CHARACTERS (keep these exact designs): खरगोश = a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist | जानवर = a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits. SETTING: जंगल — an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight. ACTION: जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि। CAMERA: wide celebratory shot, golden light. MOOD: triumph. FRAMING: full-bleed vertical 9:16 composition, one cinematic frame, no text, no caption, no border. AVOID: text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels.",
+        "estimated_duration_s": 10.44,
+        "status": "approved",
+        "attempts": 1,
+        "provider": "local-stills-ffmpeg",
+        "clip_path": "shots/s11.mp4",
+        "clip_duration_s": 12.933,
+        "keyframe_path": "keyframes/s11.png",
+        "seed": 1143,
+        "qc_passed": true,
+        "qc_score": 1.0,
+        "qc_issues": [],
+        "generation_time_s": 9.887,
+        "cost_usd": 0.0
+      }
+    ],
+    "characters": [
+      {
+        "id": "simha",
+        "name": "शेर",
+        "role": "antagonist",
+        "visual_description": "a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist",
+        "voice_id": "",
+        "aliases": []
+      },
+      {
+        "id": "kharagosh",
+        "name": "खरगोश",
+        "role": "protagonist",
+        "visual_description": "a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist",
+        "voice_id": "",
+        "aliases": []
+      },
+      {
+        "id": "vanvasi",
+        "name": "जानवर",
+        "role": "ensemble",
+        "visual_description": "a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits",
+        "voice_id": "",
+        "aliases": [
+          "जंगल के जानवर",
+          "वनवासी"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "id": "jungle",
+        "name": "जंगल",
+        "keywords": [
+          "वन",
+          "पेड़",
+          "झाड़ी"
+        ],
+        "visual_description": "an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight"
+      },
+      {
+        "id": "well",
+        "name": "कुआँ",
+        "keywords": [
+          "कुएँ",
+          "कुएं",
+          "कूप"
+        ],
+        "visual_description": "an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below"
+      }
+    ]
+  },
+  "bible": {
+    "title": "बुद्धि का फल",
+    "logline": "बुद्धि का फल: बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+    "language": "hi",
+    "language_name": "हिंदी",
+    "source_title": "Panchatantra: The Lion and the Hare",
+    "source_license": "Public domain (Panchatantra, Sanskrit; translation by Arthur W. Ryder, 1925)",
+    "style": {
+      "art_style": "Premium Indian storybook illustration: neo-Madhubani linework blended with cinematic painterly digital art, expressive stylized characters, dramatic golden god-rays through ancient sal trees, full-bleed vertical composition.",
+      "palette": "emerald green, deep indigo, saffron, antique gold, warm parchment cream",
+      "negative_prompt": "text, captions, letters, watermark, logo, extra limbs, duplicate characters, modern clothes, modern buildings, cars, blurry, low resolution, character sheet, split panels",
+      "visual_notes": "Characters are anthropomorphic animals in a timeless ancient Indian forest. Keep the same character designs, colour palette and lighting in every shot. No on-screen text, captions, logos or watermarks inside illustrations.",
+      "aspect_ratio": "9:16",
+      "resolution": "1080x1920",
+      "fps": 30,
+      "narrator_voice": "hi-IN-MadhurNeural",
+      "voice_rate": "+0%",
+      "music_mood": "gentle tanpura drone, hand percussion, no vocals",
+      "intro_kicker": "कथा रील प्रस्तुत करता है",
+      "source_label": "पंचतंत्र की कथा • हिंदी",
+      "end_kicker": "कथा का सार",
+      "end_line_1": "छोटा शरीर, बड़ी बुद्धि।",
+      "end_line_2": "जो बुद्धि से काम लेता है,\nवही जीतता है।",
+      "end_note": "पंचतंत्र • सार्वजनिक संपदा"
+    },
+    "characters": [
+      {
+        "id": "simha",
+        "name": "शेर",
+        "role": "antagonist",
+        "visual_description": "a huge muscular golden lion with a thick dark-amber mane, a small healed scar above his left eyebrow, piercing emerald green eyes, wearing a saffron cloth wrapped at the waist",
+        "voice_id": "",
+        "aliases": []
+      },
+      {
+        "id": "kharagosh",
+        "name": "खरगोश",
+        "role": "protagonist",
+        "visual_description": "a small clever grey-brown hare with very long upright ears with dark tips, a white chest, bright amber eyes, and a saffron cloth satchel tied around his waist",
+        "voice_id": "",
+        "aliases": []
+      },
+      {
+        "id": "vanvasi",
+        "name": "जानवर",
+        "role": "ensemble",
+        "visual_description": "a timid group of forest animals — a spotted deer, a wild boar, a peacock and two small rabbits",
+        "voice_id": "",
+        "aliases": [
+          "जंगल के जानवर",
+          "वनवासी"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "id": "jungle",
+        "name": "जंगल",
+        "keywords": [
+          "वन",
+          "पेड़",
+          "झाड़ी"
+        ],
+        "visual_description": "an ancient Indian jungle with giant sal trees, hanging vines, mossy rocks, ferns and warm golden shafts of sunlight"
+      },
+      {
+        "id": "well",
+        "name": "कुआँ",
+        "keywords": [
+          "कुएँ",
+          "कुएं",
+          "कूप"
+        ],
+        "visual_description": "an old circular stone well in a forest clearing, mossy carved stones, creeping vines and dark still water far below"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "sc01",
+        "index": 1,
+        "title": "डरता हुआ जंगल",
+        "summary": "बहुत समय पहले, एक घने जंगल में एक क्रूर शेर रहता था।",
+        "mood": "dread",
+        "shot_count": 2
+      },
+      {
+        "id": "sc02",
+        "index": 2,
+        "title": "बारी-बारी का सौदा",
+        "summary": "सब जानवर शेर से बोले, हम रोज़ बारी-बारी से आपके पास आएँगे।",
+        "mood": "uneasy bargain",
+        "shot_count": 2
+      },
+      {
+        "id": "sc03",
+        "index": 3,
+        "title": "खरगोश की चाल",
+        "summary": "एक दिन खरगोश की बारी आई। वह छोटा था, पर बहुत चतुर था।",
+        "mood": "playful tension",
+        "shot_count": 2
+      },
+      {
+        "id": "sc04",
+        "index": 4,
+        "title": "कुएँ की परछाई",
+        "summary": "खरगोश ने कहा, महाराज, रास्ते में दूसरा शेर मुझे रोक रहा था।",
+        "mood": "mystery",
+        "shot_count": 4
+      },
+      {
+        "id": "sc05",
+        "index": 5,
+        "title": "बुद्धि की जीत",
+        "summary": "जंगल के जानवरों ने खरगोश की बुद्धि को सलाम किया। छोटा शरीर, बड़ी बुद्धि।",
+        "mood": "triumph",
+        "shot_count": 1
+      }
+    ],
+    "rules": [
+      "Format: vertical 9:16, 1080x1920, 30 fps, 60-90 seconds.",
+      "Language: all narration and subtitles are in हिंदी; no translation in the voice track.",
+      "Visuals: reuse the exact character and location descriptions from this bible in every prompt.",
+      "Continuity: keep wardrobe, age, body shape, colours, scars, props and hair identical across shots.",
+      "Fidelity: show only events in the shot narration; do not add new characters, places, numbers or claims.",
+      "Source: Panchatantra: The Lion and the Hare (Public domain (Panchatantra, Sanskrit; translation by Arthur W. Ryder, 1925)).",
+      "Text: no baked-in text, captions, logos or watermarks inside generated pictures; subtitles and cards are added in assembly.",
+      "Do not use a character sheet, collage or split panel as a finished shot.",
+      "Music direction (not generated in the offline demo): gentle tanpura drone, hand percussion, no vocals."
+    ]
+  },
+  "timeline": {
+    "title_duration_s": 2.4,
+    "end_duration_s": 3.0,
+    "lead_in_s": 0.15,
+    "tail_s": 0.45,
+    "shot_starts": {
+      "s01": 2.4,
+      "s02": 8.448,
+      "s03": 16.752,
+      "s04": 23.184,
+      "s05": 32.76,
+      "s06": 39.816,
+      "s07": 46.632,
+      "s08": 52.896,
+      "s09": 60.048,
+      "s10": 66.264,
+      "s11": 74.712
+    },
+    "shot_durations": {
+      "s01": 6.048,
+      "s02": 8.304,
+      "s03": 6.432,
+      "s04": 9.576,
+      "s05": 7.056,
+      "s06": 6.816,
+      "s07": 6.264,
+      "s08": 7.152,
+      "s09": 6.216,
+      "s10": 8.448,
+      "s11": 8.016
+    },
+    "total_duration_s": 85.728
+  },
+  "qc_results": [
+    {
+      "shot_id": "s01",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s01.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 10.133s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 10.13s; needs at least 7.02s (estimate 7.62s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s01.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s02",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s02.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 13.233s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 13.23s; needs at least 7.90s (estimate 10.72s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s02.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s03",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s03.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 10.967s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 10.97s; needs at least 7.87s (estimate 8.47s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s03.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s04",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s04.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 15.333s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 15.33s; needs at least 7.90s (estimate 12.84s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s04.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s05",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s05.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 10.267s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 10.27s; needs at least 7.16s (estimate 7.76s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s05.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s06",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s06.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 10.4s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 10.40s; needs at least 7.31s (estimate 7.91s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s06.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s07",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s07.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 11.1s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 11.10s; needs at least 7.90s (estimate 8.61s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s07.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s08",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s08.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 9.433s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 9.43s; needs at least 6.32s (estimate 6.92s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s08.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s09",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s09.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 9.433s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 9.43s; needs at least 6.32s (estimate 6.92s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s09.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s10",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s10.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 13.067s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 13.07s; needs at least 7.90s (estimate 10.58s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s10.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    },
+    {
+      "shot_id": "s11",
+      "attempt": 1,
+      "passed": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "name": "asset_exists",
+          "passed": true,
+          "detail": "s11.mp4",
+          "severity": "error"
+        },
+        {
+          "name": "video_stream",
+          "passed": true,
+          "detail": "1080x1920, 12.933s, fps 30.0",
+          "severity": "error"
+        },
+        {
+          "name": "aspect_ratio_9_16",
+          "passed": true,
+          "detail": "1080x1920 (ratio 0.562)",
+          "severity": "error"
+        },
+        {
+          "name": "resolution",
+          "passed": true,
+          "detail": "1080x1920; needs at least 720x1280 in portrait",
+          "severity": "error"
+        },
+        {
+          "name": "duration_coverage",
+          "passed": true,
+          "detail": "clip 12.93s; needs at least 7.90s (estimate 10.44s)",
+          "severity": "error"
+        },
+        {
+          "name": "prompt_anchors",
+          "passed": true,
+          "detail": "all characters and setting named in prompt",
+          "severity": "error"
+        },
+        {
+          "name": "no_new_numbers",
+          "passed": true,
+          "detail": "no unsupported numbers",
+          "severity": "error"
+        },
+        {
+          "name": "source_grounding",
+          "passed": true,
+          "detail": "narration shares 100% of 4-char sequences with the script (threshold 45%)",
+          "severity": "error"
+        },
+        {
+          "name": "keyframe_present",
+          "passed": true,
+          "detail": "s11.png",
+          "severity": "warning"
+        }
+      ],
+      "issues": [],
+      "action": "accept"
+    }
+  ],
+  "voice_assets": [
+    {
+      "shot_id": "s01",
+      "path": "voice/s01.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 5.448,
+      "characters": 52,
+      "cost_usd": 0.0,
+      "generation_time_s": 3.305,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s02",
+      "path": "voice/s02.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 7.704,
+      "characters": 74,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.295,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s03",
+      "path": "voice/s03.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 5.832,
+      "characters": 58,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.385,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s04",
+      "path": "voice/s04.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 8.976,
+      "characters": 89,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.335,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s05",
+      "path": "voice/s05.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 6.456,
+      "characters": 53,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.239,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s06",
+      "path": "voice/s06.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 6.216,
+      "characters": 54,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.483,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s07",
+      "path": "voice/s07.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 5.664,
+      "characters": 59,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.303,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s08",
+      "path": "voice/s08.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 6.552,
+      "characters": 47,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.258,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s09",
+      "path": "voice/s09.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 5.616,
+      "characters": 47,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.354,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s10",
+      "path": "voice/s10.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 7.848,
+      "characters": 73,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.353,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    },
+    {
+      "shot_id": "s11",
+      "path": "voice/s11.mp3",
+      "provider": "edge-tts",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 7.416,
+      "characters": 72,
+      "cost_usd": 0.0,
+      "generation_time_s": 1.29,
+      "note": "DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release."
+    }
+  ],
+  "costs": [
+    {
+      "stage": "planning",
+      "provider": "local-heuristic",
+      "units": 1.0,
+      "unit": "episode",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "model=rules-v1; tokens in/out=0/0; $0.00 per episode",
+      "billable": false,
+      "pricing_source": "Built in; no API cost"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s01 attempt 1: supplied art: s01.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 10.13,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s01 attempt 1: local Ken Burns (zoom_in); rendered 10.1s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s02 attempt 1: supplied art: s02.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 13.23,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s02 attempt 1: local Ken Burns (zoom_out); rendered 13.2s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s03 attempt 1: supplied art: s03.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 10.97,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s03 attempt 1: local Ken Burns (zoom_in); rendered 11.0s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s04 attempt 1: supplied art: s04.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 15.33,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s04 attempt 1: local Ken Burns (zoom_out); rendered 15.3s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s05 attempt 1: supplied art: s05.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 10.27,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s05 attempt 1: local Ken Burns (zoom_in); rendered 10.3s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s06 attempt 1: supplied art: s06.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 10.4,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s06 attempt 1: local Ken Burns (zoom_out); rendered 10.4s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s07 attempt 1: supplied art: s07.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 11.1,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s07 attempt 1: local Ken Burns (zoom_in); rendered 11.1s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s08 attempt 1: supplied art: s08.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 9.43,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s08 attempt 1: local Ken Burns (zoom_out); rendered 9.4s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s09 attempt 1: supplied art: s09.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 9.43,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s09 attempt 1: local Ken Burns (zoom_in); rendered 9.4s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s10 attempt 1: supplied art: s10.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 13.07,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s10 attempt 1: local Ken Burns (zoom_out); rendered 13.1s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "keyframes",
+      "provider": "local-art",
+      "units": 1.0,
+      "unit": "image",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s11 attempt 1: supplied art: s11.jpg",
+      "billable": false,
+      "pricing_source": "Local/supplied art; no fee"
+    },
+    {
+      "stage": "video",
+      "provider": "local-stills-ffmpeg",
+      "units": 12.93,
+      "unit": "clip second",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s11 attempt 1: local Ken Burns (zoom_in); rendered 12.9s, trimmed at assembly",
+      "billable": false,
+      "pricing_source": "Local FFmpeg render; no fee"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 52.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s01: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 74.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s02: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 58.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s03: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 89.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s04: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 53.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s05: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 54.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s06: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 59.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s07: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 47.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s08: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 47.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s09: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 73.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s10: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    },
+    {
+      "stage": "voice",
+      "provider": "edge-tts",
+      "units": 72.0,
+      "unit": "character",
+      "unit_cost_usd": 0.0,
+      "cost_usd": 0.0,
+      "note": "s11: DEMO VOICE ONLY: unofficial Microsoft Edge read-aloud; not licensed for commercial release.",
+      "billable": false,
+      "pricing_source": "Demo-only; replace with a licensed TTS API before production"
+    }
+  ],
+  "timings": [
+    {
+      "stage": "planning",
+      "seconds": 0.004,
+      "note": "local-heuristic:rules-v1"
+    },
+    {
+      "stage": "story_bible",
+      "seconds": 0.0,
+      "note": "bible + prompt compilation"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 10.472,
+      "note": "s01 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 16.664,
+      "note": "s02 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 12.105,
+      "note": "s03 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 15.005,
+      "note": "s04 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 9.107,
+      "note": "s05 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 7.289,
+      "note": "s06 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 11.109,
+      "note": "s07 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 8.181,
+      "note": "s08 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 8.036,
+      "note": "s09 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 9.991,
+      "note": "s10 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "shot_generation",
+      "seconds": 9.887,
+      "note": "s11 attempt 1: art + video provider time"
+    },
+    {
+      "stage": "voice",
+      "seconds": 3.305,
+      "note": "s01 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.295,
+      "note": "s02 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.385,
+      "note": "s03 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.335,
+      "note": "s04 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.239,
+      "note": "s05 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.483,
+      "note": "s06 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.303,
+      "note": "s07 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.258,
+      "note": "s08 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.354,
+      "note": "s09 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.353,
+      "note": "s10 edge-tts"
+    },
+    {
+      "stage": "voice",
+      "seconds": 1.29,
+      "note": "s11 edge-tts"
+    },
+    {
+      "stage": "assembly",
+      "seconds": 120.445,
+      "note": "cards + conform + ASS burn-in + audio mix + mux"
+    },
+    {
+      "stage": "reporting",
+      "seconds": 0.014,
+      "note": "review pack + reports"
+    }
+  ],
+  "review_flags": [],
+  "final_video": "final.mp4",
+  "final_duration_s": 85.666,
+  "script_char_count": 806,
+  "error": ""
+}
