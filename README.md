@@ -247,3 +247,5 @@ Production rows use this demo’s actual episode length (85.67 s) and narration 
 - **Illustrations:** generated for this demo from one character reference sheet and included for offline reproduction. Check the terms of the image model you use for your own production art.
 - **Fonts:** Noto Sans Devanagari and Noto Serif Devanagari, Copyright 2022 The Noto Project Authors, SIL Open Font License 1.1 — see [`assets/fonts/OFL.txt`](assets/fonts/OFL.txt).
 - **Code:** original project code in this repository; no warranty. Third-party model and API terms apply when you enable paid providers.
+#   h a r n e s s  
+ 
