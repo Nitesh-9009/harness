@@ -136,7 +136,7 @@ def write_cost_reports(state: ProjectState, run_dir: str | Path) -> dict[str, An
         for flag in state.review_flags:
             md.append(f"- {flag}")
         md.append("")
-    (run_dir / "cost_report.md").write_text("\n".join(md), encoding="utf-8")
+    (run_dir / "cost_report.md").write_text("\n".join(md), encoding="utf-8", newline="\n")
     return payload
 
 
@@ -144,7 +144,7 @@ def write_review_report(state: ProjectState, run_dir: str | Path) -> None:
     run_dir = Path(run_dir)
     plan, bible, timeline = state.plan, state.bible, state.timeline
     if not plan or not bible:
-        (run_dir / "review_report.md").write_text("# Review report\n\nNo plan or story bible is available yet.\n", encoding="utf-8")
+        (run_dir / "review_report.md").write_text("# Review report\n\nNo plan or story bible is available yet.\n", encoding="utf-8", newline="\n")
         return
     md: list[str] = []
     md.append(f"# Review pack — {plan.title}\n")
@@ -236,4 +236,4 @@ def write_review_report(state: ProjectState, run_dir: str | Path) -> None:
     md.append(f"- Spent so far: **{money(metrics['total_api_cost_usd'], 4)}** ({money(metrics['cost_per_finished_minute_usd'])} per finished minute at the current duration).")
     md.append(f"- Harness wall time so far: **{metrics['total_runtime_s']:.1f} s**.")
     md.append("- Full ledger and production estimates: see `cost_report.md` and `cost_report.json`.\n")
-    (run_dir / "review_report.md").write_text("\n".join(md), encoding="utf-8")
+    (run_dir / "review_report.md").write_text("\n".join(md), encoding="utf-8", newline="\n")
